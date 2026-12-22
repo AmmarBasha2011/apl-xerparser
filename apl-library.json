@@ -1,0 +1,20 @@
+{
+  "name": "xerparser",
+  "package": "pyp6xer",
+  "version": "1.0.0",
+  "title": "مكتبة xerparser للغة APL",
+  "description": "مكتبة xerparser للغة APL. كلمات عربية للغة APL تلف حزمة xerparser.",
+  "entry": "xerparser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyp6xer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xerparser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xerparser"
+}
